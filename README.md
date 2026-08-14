@@ -561,7 +561,7 @@ def citation(metadata: dict) -> str:
 
 ## 🤝 Contributing
 
-Feel free to fork, submit issues, and create pull requests!
+<p align="center">Feel free to fork, submit issues, and create pull requests!</p>
 
 <p align="center">Happy Learning! 😊 </p>
 <p align="center">
